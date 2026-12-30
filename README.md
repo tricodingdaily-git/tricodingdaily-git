@@ -26,6 +26,10 @@ I build reliable ETL/ELT pipelines, trusted data platforms, and grounded AI appl
 | [Databricks Document + Data Assistant](https://github.com/tricodingdaily-git/databricks_document_data_assistant) | Databricks-native document and tabular retrieval, cited answers and SQL-verified calculations |
 | [Data Job Market Lakehouse](https://github.com/tricodingdaily-git/databricks_data_job_market_lakehouse) | Data ingestion, Delta Lake, data quality and analytics for job-market observations |
 
+## Additional AI-assisted development
+
+- [Venkateswara Hydraulics](https://tricodingdaily-git.github.io/venkateswara-hydraulics/) — responsive industrial website; AI-assisted implementation, static deployment, and desktop/mobile QA. [Source repository](https://github.com/tricodingdaily-git/venkateswara-hydraulics). Technical reference only, not a commercial launch.
+
 ## Certification
 
 [**Databricks Certified Generative AI Engineer Associate**](https://credentials.databricks.com/43815542-2977-4897-ba86-b5783b027a8f) — issued August 2026, valid until August 2028.
